@@ -1,0 +1,53 @@
+# Entornos virtuales de Python
+venv/
+.venv/
+env/
+ENV/
+*.venv
+conda-meta/
+
+# Byte-code, caché y compilación de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+*.whl
+
+# Variables de entorno y secretos (¡nunca subir claves o contraseñas!)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Flask y bases de datos locales
+instance/
+.webassets-cache/
+flask_session/
+*.db
+*.sqlite
+*.sqlite3
+
+# Pruebas, cobertura y linters / formateadores
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
